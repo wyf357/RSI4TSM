@@ -1,0 +1,4 @@
+{"series_id":"weekly","origin":14,"history":[1,2,3,4,5,6,7,1,2,3,4,5,6,7],"actual":[1,2,3,4]}
+{"series_id":"weekly","origin":18,"history":[1,2,3,4,5,6,7,1,2,3,4,5,6,7,1,2,3,4],"actual":[5,6,7,1]}
+{"series_id":"trend","origin":14,"history":[1,2,3,4,5,6,7,8,9,10,11,12,13,14],"actual":[15,16,17,18]}
+{"series_id":"trend","origin":18,"history":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18],"actual":[19,20,21,22]}

@@ -1,0 +1,21 @@
+FASE paper baseline, independent reproduction, version 0.1.0
+Paper: https://arxiv.org/html/2609.32689
+Date: 2026-11-23
+
+Scope: configuration-local memory and original 8H PyTorch ranker.
+No Source/Target roles, dataset inheritance, transfer gate or horizon resampling.
+Target-only forecasting interface; historical covariates can enter statistics.
+The external TSFM server supplies numerical models; weights are not bundled.
+
+Validated locally with Python 3.9.13, NumPy 1.26.4, PyTorch 2.8.0+cpu,
+and pytest 7.1.2. MCP v2 is optional and requires Python 3.11+.
+Tests: 54 passed.
+Synthetic diagnostic: 32/32 scored, zero tool errors, 8 training runs,
+16 optimizer steps. Four-record JSONL example also completed without errors.
+No live LLM, MCP connection, GPU, TSFM weights or full GIFT-Eval validation.
+
+Commands (from this directory):
+  python -m fase demo --output runs/demo.jsonl
+  python -B -m pytest -q
+For tests on hosts with unrelated pytest plugins, set
+PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 before invoking pytest.

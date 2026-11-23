@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fase-paper-baseline"
+version = "0.1.0"
+description = "Independent reproduction of the original FASE online forecasting protocol"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.24,<3", "torch>=2.2,<3"]
+
+[project.optional-dependencies]
+mcp = ["mcp>=2,<3; python_version >= '3.11'"]
+test = ["pytest>=7,<10"]
+
+[project.scripts]
+fase = "fase.runner:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["fase*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
